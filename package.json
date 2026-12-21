@@ -1,0 +1,42 @@
+{
+  "name": "waypost",
+  "version": "0.1.0",
+  "description": "Desktop hub to track and resume all your projects",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis",
+    "test:e2e": "node test/e2e.js"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.50.0"
+  },
+  "author": "Waypost contributors",
+  "license": "MIT",
+  "build": {
+    "appId": "dev.waypost.app",
+    "productName": "Waypost",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "runAfterFinish": true,
+      "include": "build/installer.nsh"
+    }
+  },
+  "productName": "Waypost"
+}

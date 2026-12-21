@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Waypost</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand"><img src="logo.png" alt="" width="28" height="28"> Waypost</div>
+    <nav>
+      <button data-view="focus" class="nav active">Focus</button>
+      <button data-view="all" class="nav">All projects</button>
+      <button data-view="inbox" class="nav">Inbox <span id="inboxBadge" class="badge hidden"></span></button>
+      <button data-view="health" class="nav">Health</button>
+      <button data-view="settings" class="nav">Settings</button>
+    </nav>
+    <button id="addBtn" class="primary">+ Add project</button>
+    <button id="syncBtn" class="ghost">⟳ Sync</button>
+    <div id="syncStatus" class="hint2">Not synced yet</div>
+    <div class="hint">Ctrl+Alt+P toggles this window</div>
+  </aside>
+  <main id="main"></main>
+  <section id="drawer" class="hidden"></section>
+  <div id="toast" class="hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
