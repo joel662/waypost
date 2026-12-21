@@ -7,7 +7,7 @@ If you juggle a pile of repos, you lose time working out where each one stood: w
 uncommitted, what changed on the remote, who is waiting on you. Waypost keeps one **next action** per project,
 shows git and GitHub state at a glance, and nests related repos into groups. It runs locally, in your tray.
 
-![All projects](docs/screenshots/all-projects.png)
+![Waypost demo](docs/demo.gif)
 
 ## Features
 
@@ -27,9 +27,9 @@ shows git and GitHub state at a glance, and nests related repos into groups. It 
   stars, groups and notes survive a reinstall or follow you between machines. No accounts, no keys.
 - Starts quietly in the tray at sign-in if you want it to. `Ctrl+Alt+P` shows or hides the window.
 
-| Focus | Health |
-|---|---|
-| ![Focus](docs/screenshots/focus.png) | ![Health](docs/screenshots/health.png) |
+| All projects | Focus | Health |
+|---|---|---|
+| ![All projects](docs/screenshots/all-projects.png) | ![Focus](docs/screenshots/focus.png) | ![Health](docs/screenshots/health.png) |
 
 ## Install
 
